@@ -1,0 +1,11 @@
+store,product,avg_demand,safety_stock,reorder_point,current_stock,reorder_needed
+Store_A,Bread,43.33,25.63,242.29,192,True
+Store_A,Eggs,43.39,25.74,242.66,90,True
+Store_A,Milk,43.35,24.7,241.44,188,True
+Store_A,Rice,43.33,24.67,241.32,142,True
+Store_A,Sugar,43.39,25.03,241.99,150,True
+Store_B,Bread,43.32,24.12,240.71,162,True
+Store_B,Eggs,43.34,24.88,241.59,111,True
+Store_B,Milk,43.36,24.86,241.66,130,True
+Store_B,Rice,43.35,24.75,241.52,82,True
+Store_B,Sugar,43.29,23.84,240.27,179,True
